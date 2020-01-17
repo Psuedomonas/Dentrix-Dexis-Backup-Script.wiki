@@ -1,4 +1,3 @@
-# About
 Welcome to the Backup-Powershell wiki!
 
 Backup-Powershell is a batch script and a powershell script that automates backups of Dentrix and Dexis software, then shuts down the computer.
