@@ -13,7 +13,7 @@ Simply place both scripts in the same directory.
 
 ## Roadmap
 Current Version:
-* Preferably provide a Windows form that allows backup directory path selection for ease of use.
+* Preferably provide a Windows form directory widget for backup path selection for ease of use.
 * Complete automation step (if it will be included)
 * Complete backup scripts with source directories (may exclude from github... maybe)
 * Test final version
