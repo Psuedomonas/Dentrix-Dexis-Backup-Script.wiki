@@ -7,11 +7,11 @@ The script is activated by the user clicking/launching the batch file
 
 This launches the powershell script without requiring changes to powershell script run permissions. The script provides the user with a windows form GUI for directing the backup location. The Dentrix and Dexis are backed up to the user selected directory.
 
-# To Install (if needed)
+## To Install (if needed)
 Simply place both scripts in the same directory.
 
 
-# Roadmap
+## Roadmap
 Current Version:
 * Preferably provide a Windows form that allows path selection for backup for ease of use.
 * Complete automation step (if it will be included)
