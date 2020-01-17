@@ -1,14 +1,17 @@
+# About
 Welcome to the Backup-Powershell wiki!
 
-Backup-Powershell
+Backup-Powershell is a batch script and a powershell script that automates backups of Dentrix and Dexis software, then shuts down the computer.
 
-Automate and configure file backups with powershell
+The script is activated by the user clicking/launching the batch file
+> AutomateBackup.bat
+This launches the script without requiring changes to powershell script run permissions. The script provides the user with a windows form GUI for directing the backup location. The Dentrix and Dexis are backed up to the user selected directory.
 
-# About
-Powershell script to back up two folders (dentrix and dexis). The script is launched via batch script to avoid altering powershell security settings. Uses windows forms for GUI for user input.
+# To Install (if needed)
+Simply place both scripts in the same directory.
+
 
 # Roadmap
-
 Current Version:
 * Preferably provide a Windows form that allows path selection for backup for ease of use.
 * Complete automation step (if it will be included)
