@@ -23,3 +23,4 @@ Current Version:
 
 Future Version(s):
 * Update for later releases of Dentrix and Dexis
+* Any applicable optimizations for end user
